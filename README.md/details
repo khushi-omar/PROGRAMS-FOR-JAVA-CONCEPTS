@@ -1,15 +1,82 @@
-Java-Concepts/
+# Java Programs Collection
 
-├── 09-Collections/
-│   ├── ArrayListDemo.java
-│   ├── HashMapDemo.java
-│   ├── LinkedListDemo.java
-│   ├── HashSetDemo.java
-│   └── IteratorDemo.java
-│
-├── 11-JDBC/
-│   ├── JDBCConnection.java
-│   ├── InsertData.java
-│   ├── SelectData.java
-│   ├── UpdateData.java
-│   └── DeleteData.java
+A collection of Java programs demonstrating **Core Java Concepts**, **OOP**, **Exception Handling**, **Multithreading**, and **Collections Framework**. 
+
+## Table of Contents
+
+1. Classes and Objects (p1 - p5)  
+2. Inheritance (p6 - p9)  
+3. Polymorphism (p10 - p12)  
+4. Encapsulation (p16)  
+5. Interfaces & Abstract Classes (p13 - p15)  
+6. Exception Handling (p17 - p20)  
+7. Multithreading (p21 - p23)  
+8. Collections Framework (p24 - p28)  
+
+---
+
+## How to Run Programs
+
+1. **Clone the repository:**  
+```bash
+$ git remote add origin https://github.com/khushi-omar/PROGRAMS-FOR-JAVA-CONCEPTS.git
+```
+
+2. **Navigate to folder:**  
+```bash
+cd java-programs
+```
+
+3. **Compile a program:**  
+```bash
+javac p1.java
+```
+
+4. **Run the program:**  
+```bash
+java p1
+```
+
+> Replace `p1` with the file name of the program you want to run.
+
+---
+
+## Concepts Covered
+
+### Classes and Objects
+- Create classes and objects, constructors (default, parameterized, copy)
+- `this` keyword, static members, final variables/methods
+
+### Inheritance
+- Single, Multilevel, Hierarchical, Hybrid (via interfaces)
+- Method reuse, `extends` keyword, interface implementation
+
+### Polymorphism
+- Compile-time (method overloading)
+- Runtime (method overriding, dynamic method dispatch)
+
+### Encapsulation
+- Private variables, getters/setters, data hiding
+
+### Interfaces & Abstract Classes
+- Define and implement interfaces
+- Multiple inheritance via interfaces
+- Abstract classes and methods
+
+### Exception Handling
+- `try`, `catch`, `finally`
+- Multiple catch blocks
+- `throw`, `throws`, custom exceptions
+
+### Multithreading
+- Extending `Thread` class
+- Implementing `Runnable` interface
+- Synchronization (`synchronized` keyword)
+- Thread sleep and concurrent execution
+
+### Collections Framework
+- ArrayList, LinkedList, HashSet, HashMap, PriorityQueue
+- Adding, removing, accessing, sorting, reversing elements
+
+---
+
